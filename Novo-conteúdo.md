@@ -1,0 +1,1 @@
+Um wiki é um site projetado para que grupos de pessoas capturem e compartilhem ideias rapidamente, criando páginas simples e vinculando-as umas às outras. 

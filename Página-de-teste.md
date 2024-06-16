@@ -1,0 +1,1 @@
+É uma página de escrita colaborativa
